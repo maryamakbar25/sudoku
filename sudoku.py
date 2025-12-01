@@ -167,7 +167,7 @@ if apply_move:
 # Intro text (full width)
 st.write(
     """
-Learn how to solve Sudoku using constraints and simple probability.
+Play Sudoku using constraints and simple probability.
 
 Use the sidebars to input a value between 1 and 9, or clear a cell by inputting 0.
 When you get stuck, use the suggested next move to fill in the cell with the smallest number of candidates.
